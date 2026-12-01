@@ -26,6 +26,7 @@ Concretely, I work on two questions:
 2. **Emergent behavior and communication in multi-agent systems.** What behaviors and communication structures emerge on their own when models interact? How can we interpret a multi-agent system as a whole, beyond interpreting a single model? I am also excited about the bridge in both directions: using what we know about human societies to understand agents, and using agents to better understand society.
 
 ## Latest News
+* **[Dec 2026]** New first-author preprint: [AutoCode-RL: Climbing the Difficulty Pyramid with Verifiable Synthetic Problems](/files/autocoderl_arxiv.pdf).
 * **[Oct 2026]** [FrontierCS 2: A Benchmark for Computer Science R&D](https://arxiv.org/abs/2610.29932) is now on arXiv.
 * **[Sep 2026]** Three papers accepted to **NeurIPS 2026**: [FrontierSmith](https://arxiv.org/abs/2605.14445) (**Spotlight**), [Harbor](https://arxiv.org/abs/2609.04298), and [Agents' Last Exam](https://arxiv.org/abs/2606.05405).
 * **[Sep 2026]** [EmbodiedSWE: Coding Agents for Long Horizon Dexterous Robotics](https://arxiv.org/abs/2609.27308) is now on arXiv.
